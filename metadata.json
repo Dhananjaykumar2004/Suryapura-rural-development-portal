@@ -1,0 +1,6 @@
+{
+  "name": "Suryapura Rural Development Portal",
+  "description": "Suryapura Rural Development Portal (सूर्यपुरा ग्राम विकास पोर्टल) - A comprehensive responsive platform highlighting rural development initiatives, agricultural dashboards, public services, smart education, digital governance, and success stories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
